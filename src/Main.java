@@ -6,7 +6,7 @@ public class Main {
         if (a > b) {
             System.out.println("Not true");}
         else
-            System.out.println("True");
+            System.out.println("Hello from GitHub");
         }
     }
 
